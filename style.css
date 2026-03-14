@@ -1,0 +1,32 @@
+table{
+    width: 100%;
+}
+
+
+td{
+    width: 5%;
+    height: 8vh;
+    
+}
+.elemento {border: solid;}
+
+.classe {background-color: rgb(175, 226, 98);
+    border: solid black 2px;}
+
+.classe2 {background-color: rgba(243, 148, 70, 0.607); border: solid black 2px;}
+
+.classe3 {background-color: rgb(247, 204, 96); border: solid black 2px;}
+
+.classe4 {background-color: rgba(214, 108, 170, 0.5); border: solid black 2px; }
+
+.classe5 {background-color: rgba(25, 152, 226, 0.311); border: solid black 2px;}
+
+.classe6 {background-color: rgba(18, 204, 33, 0.215); border: solid black 2px;}
+
+.classe7 {background-color: rgba(139, 217, 247, 0.415); border: solid black 2px;}
+
+.classe8 {background-color: rgba(54, 54, 219, 0.675); border: solid black 2px;}
+
+.classe9 {background-color: rgba(100, 148, 237, 0.432); border: solid black 2px;}
+
+.classe10 {background-color: rgba(213, 161, 237, 0.752); border: solid black 2px;}
